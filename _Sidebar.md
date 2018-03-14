@@ -1,6 +1,7 @@
 * [[Getting started]]
 * [[Manual|A tour of opa]]
-* [[test|a.text1]]
+* [[test1|a.text1]]
+* [[test2|a.text2]]
 ----
 
 * [API](http://doc.opalang.org/)
