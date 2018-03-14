@@ -1,4 +1,4 @@
-1. [[A tour of Opa1]]
+1. [[A tour of Opa]]
 2. [[Getting started]]
 3. [[Hello, chat]]
 4. [[Hello, wiki]]

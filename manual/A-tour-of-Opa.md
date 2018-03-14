@@ -1,4 +1,4 @@
-A tour of Opa
+A tour of Opa1
 =============
 
 Opa is a full-stack open source web development framework for JavaScript
