@@ -1,5 +1,5 @@
 * [[Getting started]]
-* [[Manual|A tour of opa1]]
+* [[Manual|A tour of opa]]
 
 ----
 
